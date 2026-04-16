@@ -17,7 +17,6 @@ body {
 /* ── Layout ── */
 .app {
   width: 100%;
-  min-width: 680px;
 }
 
 .container {
@@ -283,6 +282,14 @@ body {
 
 /* ── Responsive ── */
 @media (max-width: 520px) {
-  body { padding: 1.5rem 0.75rem; align-items: flex-start; }
-  .container { padding: 1.5rem; }
-}
+   body {
+     padding: 1rem 0.75rem;
+     align-items: flex-start;
+     max-width: 100%;         /* fill the viewport */
+   }
+   .container { padding: 1.25rem 1rem; }
+   .logo-text  { font-size: 1.1rem; }
+   .task-item  { padding: 10px 10px; }
+   .todo-input,
+   .add-btn    { height: 44px; }  /* thumb-friendly tap targets */
+ }
